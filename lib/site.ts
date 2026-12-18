@@ -9,8 +9,7 @@ export const PLACEHOLDER_EMAIL = 'info@gmail.com';
 export const site = {
   appName: 'Avyaan Gold',
   company: 'AVYAAN GOLD',
-  // TODO: the company's real email, as the store listings give it.
-  email: PLACEHOLDER_EMAIL,
+  email: 'avyaan.cnc@gmail.com',
   phone: '+91 9636936969',
 };
 
